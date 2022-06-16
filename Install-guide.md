@@ -211,5 +211,3 @@
     ```
     python3 -m pip install -r requirements.txt
     ```
-
-## That's all! Congrats 🫱🏻‍🫲🏼
