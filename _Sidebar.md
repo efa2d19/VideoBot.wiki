@@ -1,4 +1,4 @@
-* [Install guide](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+* [Install guide](https://github.com/Drugsosos/VideoBot/wiki/Install-guide)
   * [Pre-requirements](https://github.com/Drugsosos/VideoBot/wiki/Install-guide#pre-requirements)
   * [Installation](https://github.com/Drugsosos/VideoBot/wiki/Install-guide#installation)
 * [Settings info](https://github.com/Drugsosos/VideoBot/wiki/Settings-info)
