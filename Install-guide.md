@@ -200,14 +200,33 @@
       </details>
 
 
-3. Install dependencies
+3. Install Poetry
 
     ```
-    pip3 install -r requirements.txt
+    pip3 install poetry
     ```
 
     or
 
     ```
-    python3 -m pip install -r requirements.txt
+    python3 -m pip install poetry
     ```
+
+4. Install dependencies
+
+    ```
+    poetry install
+    ```
+
+5. Set up .env config
+
+   * Copy .env.example
+   * Remove .example from it's name
+   * Enter CLIENT_ID and CLIENT_SECRET ((where to get them?)[])
+   * Change other settings if you want to
+
+6. Run script 
+   
+   ```
+   poetry run python main.py
+   ```
