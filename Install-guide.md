@@ -222,7 +222,7 @@
 
    * Copy .env.example
    * Remove .example from it's name
-   * Enter CLIENT_ID and CLIENT_SECRET ((where to get them?)[])
+   * Enter CLIENT_ID and CLIENT_SECRET   ([where to get them?](https://github.com/Drugsosos/VideoBot/wiki/How-to-create-Reddit-application%3F))
    * Change other settings if you want to
 
 6. Run script 
