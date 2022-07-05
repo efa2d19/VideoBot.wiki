@@ -1,6 +1,6 @@
 ## How to create Reddit app
 
-1. Go to (Reddit Apps)[https://www.reddit.com/prefs/apps/]
+1. Go to [Reddit Apps](https://www.reddit.com/prefs/apps/)
 
 2. Click the create another app button
 
